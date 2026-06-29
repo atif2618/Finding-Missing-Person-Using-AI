@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.streamlit/
+.vscode/
+.idea/
+.DS_Store
+
+venv/
+env/
+
+*.db
+key.json
+*.json
+key.json

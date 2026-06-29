@@ -1,0 +1,18 @@
+credentials:
+  usernames:
+    atif:
+      email: loharatif7@gmail.com
+      name: Atif Lohar
+      city: Mumbai
+      area: Maharashtra
+      role: Admin
+      password: "$2b$12$8dPsk3gPb7DPCPGbsFCBduXJAqGT22CtANsLwkMPiCZ3dN3rG1ucG"
+
+cookie:
+  expiry_days: 1
+  key: "8d4c2f91e6b743ab8f3d5c7a9e1f2b6c4d8a7f5e9b3c1d6a8f2b4c7d9e1a3f5"
+  name: "ai_missing_person_cookie"
+
+preauthorized:
+  emails:
+    - loharatif7@gmail.com
